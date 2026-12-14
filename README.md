@@ -22,4 +22,4 @@ WordPress.com, HTML, Git, GitHub, GitHub Pages, YouTube.
 3. Lancer l'import et attribuer le contenu à un utilisateur.
 
 ## Auteur
-Ismail Lakhdouri – BUT R&T, IUT de Créteil-Vitry (UPEC)
+Ismail Lakhdouri – BUT R&T, IUT de Créteil-Vitry (UPEC) 
